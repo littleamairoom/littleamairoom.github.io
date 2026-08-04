@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Amairoom</title>
+<meta name="description" content="Little Amairoom は iOS 向けアプリケーションの企画・開発・運営を行う事業です。">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1a1a1a; --muted: #5f6368;
+    --rule: #e3e3e6; --accent: #2f5d3a; --card: #f7f7f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121316; --fg: #ececee; --muted: #a3a4a9;
+      --rule: #2a2c31; --accent: #8fc79e; --card: #1a1c20;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Segoe UI", sans-serif;
+    line-height: 1.85; font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 72px 0 40px; border-bottom: 1px solid var(--rule); }
+  h1 { font-size: 30px; letter-spacing: .02em; margin: 0 0 6px; font-weight: 700; }
+  .tagline { margin: 0; color: var(--muted); font-size: 15px; }
+  section { padding: 40px 0; border-bottom: 1px solid var(--rule); }
+  h2 { font-size: 15px; letter-spacing: .09em; text-transform: uppercase;
+       color: var(--accent); margin: 0 0 16px; font-weight: 700; }
+  h3 { font-size: 17px; margin: 0 0 4px; font-weight: 700; }
+  p { margin: 0 0 14px; }
+  p:last-child { margin-bottom: 0; }
+  .product { background: var(--card); border-radius: 12px; padding: 22px 24px; }
+  .product .meta { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2em; }
+  li { margin-bottom: 4px; }
+  dl { margin: 0; }
+  .row { display: flex; gap: 20px; padding: 12px 0; border-top: 1px solid var(--rule); }
+  .row:first-child { border-top: none; }
+  dt { flex: 0 0 8.5em; color: var(--muted); font-size: 14px; }
+  dd { margin: 0; flex: 1 1 auto; word-break: break-word; }
+  a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  .en { color: var(--muted); font-size: 14.5px; }
+  .en dt, .en dd { font-size: 14.5px; }
+  .note { color: var(--muted); font-size: 13px; line-height: 1.7; }
+  footer { padding: 32px 0 64px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 560px) {
+    header { padding-top: 52px; }
+    .row { display: block; }
+    dt { margin-bottom: 2px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Little Amairoom</h1>
+  <p class="tagline">iOS アプリケーションの企画・開発・運営</p>
+</header>
+
+<main>
+
+<section>
+  <h2>事業について</h2>
+  <p>Little Amairoom は、東京を拠点に iOS 向けアプリケーションの企画・開発・運営を行う事業です。</p>
+  <p>手がけるのは、趣味やコレクションのように「長く続ける営み」を支える道具です。表示する数字は実測した値だけにする、データの書き出しと復元はいつでもできるようにする、といった方針を製品全体で一貫させています。企画から開発、公開後の保守までを自社で担当しています。</p>
+</section>
+
+<section>
+  <h2>製品</h2>
+  <div class="product">
+    <h3>MtG Wishlist</h3>
+    <p class="meta">iOS 26 以降 / iPhone / 日本語 — リリース準備中</p>
+    <p>トレーディングカードゲーム Magic: The Gathering のカードを買うための、買い物リストアプリです。</p>
+    <ul>
+      <li>欲しいカードを、セット・言語・仕上げまで指定して登録し、希望価格を設定できます</li>
+      <li>デッキリストを貼り付けると、最安の紙の印刷を自動で解決して一括登録できます</li>
+      <li>実際に買えた金額を記録し、購入台帳として蓄積できます</li>
+      <li>相場は、購入時に匿名で共有された実測値だけを集計して表示します</li>
+    </ul>
+    <p class="note">Magic: The Gathering は Wizards of the Coast LLC の商標です。本アプリおよび当事業は Wizards of the Coast LLC とは関係のない非公式のものです。</p>
+  </div>
+</section>
+
+<section>
+  <h2>事業概要</h2>
+  <dl>
+    <div class="row"><dt>屋号</dt><dd>Little Amairoom</dd></div>
+    <div class="row"><dt>事業内容</dt><dd>iOS アプリケーションの企画・開発・運営</dd></div>
+    <div class="row"><dt>所在地</dt><dd>〒150-0043 東京都渋谷区道玄坂1丁目10番8号 渋谷道玄坂東急ビル2F−C</dd></div>
+    <div class="row"><dt>電話番号</dt><dd><a href="tel:+819062494922">090-6249-4922</a></dd></div>
+    <div class="row"><dt>メール</dt><dd><a href="mailto:little.amairoom@gmail.com">little.amairoom@gmail.com</a></dd></div>
+  </dl>
+</section>
+
+<section class="en">
+  <h2>English</h2>
+  <p>Little Amairoom is a sole proprietorship based in Tokyo, Japan. We design, develop and operate iOS applications, handling everything from planning through to post-release maintenance in house.</p>
+  <dl>
+    <div class="row"><dt>Business</dt><dd>iOS application development and operation</dd></div>
+    <div class="row"><dt>Address</dt><dd>2F-C, Shibuya Dogenzaka Tokyu Bldg., 1-10-8 Dogenzaka, Shibuya-ku, Tokyo 150-0043, Japan</dd></div>
+    <div class="row"><dt>Phone</dt><dd><a href="tel:+819062494922">+81 90 6249 4922</a></dd></div>
+    <div class="row"><dt>Email</dt><dd><a href="mailto:little.amairoom@gmail.com">little.amairoom@gmail.com</a></dd></div>
+  </dl>
+</section>
+
+</main>
+
+<footer>© 2026 Little Amairoom</footer>
+
+</div>
+</body>
+</html>
